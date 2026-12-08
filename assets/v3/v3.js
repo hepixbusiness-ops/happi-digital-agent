@@ -308,7 +308,9 @@
         onUpdate: function (self) { introP = self.progress; intro.classList.toggle('is-wall', self.progress > .88); }
       }
     });
-    tl.fromTo(grid, { scale: function () { return g.S; }, clipPath: function () { return g.card; } },
+    gsap.set(grid, { opacity: 0 });
+    tl.to(grid, { opacity: 1, duration: .1 }, .02)
+      .fromTo(grid, { scale: function () { return g.S; }, clipPath: function () { return g.card; } },
         { scale: function () { return g.S; }, clipPath: function () { return g.tile; }, duration: .45, ease: 'power2.inOut' }, 0)
       .to('.intro-hint, .intro-trail', { opacity: 0, duration: .08 }, 0)
       .to('.intro-copy .micro, .intro-sub', { opacity: 0, filter: 'blur(10px)', duration: .2 }, 0)
