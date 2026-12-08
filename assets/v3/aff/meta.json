@@ -1,0 +1,142 @@
+[
+ {
+  "key": "sante",
+  "title": "Centre de santé",
+  "tag": "Santé",
+  "w": 775,
+  "h": 1100
+ },
+ {
+  "key": "allemand",
+  "title": "Cours de langue allemand",
+  "tag": "Formation",
+  "w": 880,
+  "h": 1100
+ },
+ {
+  "key": "formations",
+  "title": "Formations certifiantes",
+  "tag": "Formation",
+  "w": 880,
+  "h": 1100
+ },
+ {
+  "key": "beaute",
+  "title": "Maison de la beauté",
+  "tag": "Beauté",
+  "w": 880,
+  "h": 1100
+ },
+ {
+  "key": "novembre",
+  "title": "Akademika · Rentrée",
+  "tag": "Éducation",
+  "w": 1100,
+  "h": 1100
+ },
+ {
+  "key": "semaine",
+  "title": "Akademika · Coaching",
+  "tag": "Éducation",
+  "w": 1100,
+  "h": 1100
+ },
+ {
+  "key": "bts",
+  "title": "Admission BTS & Licence",
+  "tag": "Éducation",
+  "w": 1100,
+  "h": 1100
+ },
+ {
+  "key": "motopompe",
+  "title": "Dreams Building · Motopompe",
+  "tag": "BTP",
+  "w": 903,
+  "h": 760
+ },
+ {
+  "key": "etancheite",
+  "title": "Dreams Building · Étanchéité",
+  "tag": "BTP",
+  "w": 777,
+  "h": 1100
+ },
+ {
+  "key": "cri",
+  "title": "CRI Pumps · Pompage",
+  "tag": "Industrie",
+  "w": 619,
+  "h": 1100
+ },
+ {
+  "key": "pharel",
+  "title": "pharel.cloud · Maquette offerte",
+  "tag": "Studio",
+  "w": 880,
+  "h": 1100
+ },
+ {
+  "key": "maris",
+  "title": "Maris · Étanchéité durable",
+  "tag": "BTP",
+  "w": 1100,
+  "h": 1100
+ },
+ {
+  "key": "maris-details",
+  "title": "Maris · Détails complexes",
+  "tag": "BTP",
+  "w": 619,
+  "h": 1100
+ },
+ {
+  "key": "mariseal",
+  "title": "Pourquoi choisir Mariseal",
+  "tag": "BTP",
+  "w": 777,
+  "h": 1100
+ },
+ {
+  "key": "cri-solutions",
+  "title": "CRI · Solutions de pompage",
+  "tag": "Industrie",
+  "w": 778,
+  "h": 1100
+ },
+ {
+  "key": "toitures",
+  "title": "Étanchéité des toitures",
+  "tag": "BTP",
+  "w": 777,
+  "h": 1100
+ },
+ {
+  "key": "soprema",
+  "title": "Soprema · Toit sec",
+  "tag": "BTP",
+  "w": 880,
+  "h": 1100
+ },
+ {
+  "key": "ban-soprema",
+  "title": "Bannière Soprema",
+  "tag": "Bannière",
+  "w": 1080,
+  "h": 1080
+ },
+ {
+  "key": "ban-mariseal",
+  "title": "Bannière Mariseal",
+  "tag": "Bannière",
+  "w": 1080,
+  "h": 1080
+ },
+ {
+  "key": "ban-maris",
+  "title": "Bannière Mariseal Détail",
+  "tag": "Bannière",
+  "w": 1100,
+  "h": 1100
+ }
+]
