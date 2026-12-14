@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nos offres · Pharel Studio | Sites web et packs à Yaoundé</title>
-<meta name="description" content="Sites web dès 252 000 FCFA, ou packs complets avec vidéos, affiches et identité visuelle de 500 000 à 3 500 000 FCFA. Paiement en plusieurs fois par MTN MoMo, Orange Money ou virement.">
+<meta name="description" content="Sites web dès 252 000 FCFA, packs vidéo et affiches dès 90 000 FCFA, ou packs complets de 500 000 à 3 500 000 FCFA. Paiement en plusieurs fois par MTN MoMo, Orange Money ou virement.">
 <meta property="og:title" content="Nos offres · Pharel Studio">
 <meta property="og:description" content="Un site web seul, ou un pack complet avec vidéos et affiches, payable en plusieurs fois.">
 <meta property="og:url" content="https://pharel.cloud/packs.html">
@@ -30,6 +30,10 @@
     { "@type": "Offer", "name": "E-commerce & IA", "priceCurrency": "XAF",
       "priceSpecification": { "@type": "PriceSpecification", "minPrice": "650000", "priceCurrency": "XAF" },
       "description": "Boutique en ligne, paiement MTN MoMo et Orange Money, gestion de stock, chatbot IA, tableau de bord admin, maintenance 6 mois." },
+    { "@type": "Offer", "name": "Pack Vidéo", "price": "250000", "priceCurrency": "XAF",
+      "description": "5 vidéos publicitaires de 15 à 30 secondes, formats réseaux sociaux et site, sous-titres inclus." },
+    { "@type": "Offer", "name": "Pack Affiche", "price": "90000", "priceCurrency": "XAF",
+      "description": "10 affiches pour les réseaux sociaux, avec une version imprimable A4 ou A5." },
     { "@type": "Offer", "name": "Pack Lancement", "price": "500000", "priceCurrency": "XAF",
       "description": "Site vitrine responsive, 4 affiches publicitaires et 1 vidéo en motion design." },
     { "@type": "Offer", "name": "Pack Croissance", "price": "2000000", "priceCurrency": "XAF",
@@ -104,6 +108,8 @@
   .jump { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
   .packs + .group-head { margin-top: 0; }
   .sites { padding-bottom: clamp(64px, 10vw, 120px); }
+  .duo { grid-template-columns: repeat(2, 1fr); max-width: 840px; margin: 0 auto; }
+  @media (max-width: 960px) { .duo { grid-template-columns: 1fr; max-width: 560px; } }
 
   /* Paiement et méthode */
   .band { border-top: 1px solid var(--hair); padding: clamp(56px, 9vw, 104px) 0; }
@@ -180,9 +186,10 @@
   <header class="hero wrap">
     <p class="micro">Offres · Sites web et packs</p>
     <h1>Tout ce qu'il faut pour <em>vendre</em>, au bon prix.</h1>
-    <p>Un site web seul pour être trouvé et contacté, ou un pack complet avec vos vidéos publicitaires et vos affiches dans le même style. Toujours payable en plusieurs fois.</p>
+    <p>Un site web seul pour être trouvé et contacté, des vidéos ou des affiches pour vos réseaux, ou un pack complet qui réunit tout dans le même style.</p>
     <div class="jump">
       <a class="btn btn-light" href="#sites-web">Les sites web</a>
+      <a class="btn btn-line" href="#creatifs">Vidéos et affiches</a>
       <a class="btn btn-line" href="#packs">Les packs complets</a>
     </div>
   </header>
@@ -250,6 +257,52 @@
       </ul>
       <a class="btn btn-line" href="https://wa.me/237699179254?text=Bonjour%20Pharel%2C%20la%20formule%20E-commerce%20%26%20IA%20m%27int%C3%A9resse.">
         <svg><use href="#i-wa"/></svg>Choisir cette formule
+      </a>
+    </article>
+  </section>
+
+  <div class="wrap">
+    <div class="group-head" id="creatifs">
+      <div><p class="micro">Nouveau · Vidéos et affiches</p><h2>Pour vos réseaux.</h2></div>
+      <p>Des vidéos et des affiches prêtes à publier, avec votre logo et vos couleurs, sans commander de site.</p>
+    </div>
+  </div>
+
+  <section class="wrap packs sites duo" aria-label="Les packs vidéo et affiche">
+    <article class="pack reveal">
+      <h2>Pack Vidéo</h2>
+      <p class="for">Pour faire de la publicité sur TikTok, Facebook, Instagram et WhatsApp.</p>
+      <div class="price">
+        <span class="from">Prix du pack</span>
+        <strong>250 000<small>FCFA</small></strong>
+        <p class="pay">5 vidéos</p>
+      </div>
+      <ul>
+        <li><svg><use href="#i-check"/></svg>5 vidéos publicitaires de 15 à 30 secondes</li>
+        <li><svg><use href="#i-check"/></svg>Formats réseaux sociaux (vertical) et site (horizontal)</li>
+        <li><svg><use href="#i-check"/></svg>Sous-titres inclus</li>
+        <li><svg><use href="#i-check"/></svg>Votre logo et vos couleurs</li>
+      </ul>
+      <a class="btn btn-light" href="https://wa.me/237699179254?text=Bonjour%20Pharel%2C%20le%20Pack%20Vid%C3%A9o%20m%27int%C3%A9resse.">
+        <svg><use href="#i-wa"/></svg>Choisir ce pack
+      </a>
+    </article>
+
+    <article class="pack reveal">
+      <h2>Pack Affiche</h2>
+      <p class="for">Pour vos publications, vos promotions et vos annonces.</p>
+      <div class="price">
+        <span class="from">Prix du pack</span>
+        <strong>90 000<small>FCFA</small></strong>
+        <p class="pay">10 affiches</p>
+      </div>
+      <ul>
+        <li><svg><use href="#i-check"/></svg>10 affiches pour les réseaux sociaux</li>
+        <li><svg><use href="#i-check"/></svg>Une version imprimable en A4 ou A5</li>
+        <li><svg><use href="#i-check"/></svg>Votre logo et vos couleurs</li>
+      </ul>
+      <a class="btn btn-line" href="https://wa.me/237699179254?text=Bonjour%20Pharel%2C%20le%20Pack%20Affiche%20m%27int%C3%A9resse.">
+        <svg><use href="#i-wa"/></svg>Choisir ce pack
       </a>
     </article>
   </section>
@@ -344,6 +397,7 @@
           <tbody>
             <tr><td>Site Vitrine, Site Professionnel</td><td colspan="2">En 2 versements</td></tr>
             <tr><td>E-commerce &amp; IA</td><td colspan="2">En 3 versements</td></tr>
+            <tr><td>Pack Vidéo, Pack Affiche</td><td colspan="2">Selon ce qui est convenu avec vous avant de commencer</td></tr>
             <tr><td>Pack Lancement</td><td>250 000 FCFA</td><td>250 000 FCFA à la livraison</td></tr>
             <tr><td>Pack Croissance</td><td>500 000 FCFA</td><td>500 000 FCFA à la livraison, puis 500 000 FCFA un mois et deux mois après</td></tr>
             <tr><td>Pack Sur-mesure</td><td>Selon le devis</td><td>Un règlement chaque mois</td></tr>
